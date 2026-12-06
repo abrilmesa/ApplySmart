@@ -1,0 +1,43 @@
+job_id,title,description
+D01,Junior Reporting Analyst,"Build weekly dashboards and explain changes to store teams.
+Required: Excel and SQL
+Preferred: Tableau"
+D02,Business Intelligence Analyst Intern,"Build reports and maintain metric definitions.
+Required: Power BI, SQL, and data modeling
+Preferred: DAX and Snowflake"
+D03,Junior Marketing Analytics Analyst,"Help the growth team understand acquisition.
+Required: GA4 and Excel
+Preferred: A/B testing and Looker"
+D04,Data Analytics Intern,"Analyze survey data for a research team.
+Required: R programming and statistics
+Preferred: Tableau"
+D05,Entry-Level Data Quality Analyst,"Investigate duplicate supplier records.
+Required: SQL and data quality
+Preferred: Excel and Snowflake"
+D06,Junior Data Analyst,"Work with company dashboards and track product metrics.
+Required: Python and SQL
+Preferred: Pandas, Tableau, Excel and data visualization"
+D07,Reporting Analyst Intern,"Automate Excel and Tableau reports.
+Minimum qualifications: Excel
+Preferred: SQL, Tableau and Python"
+D08,Junior Analytics Associate,"Report experimental results to a product team.
+Required: SQL and hypothesis testing
+Preferred: Python and Looker"
+D09,Junior BI Analyst,"Maintain sales and inventory reports.
+Required: SQL and Tableau
+Preferred: dimensional modeling, Git"
+D10,Analytics Intern,"Collect weekly lead metrics for client teams.
+Required: Salesforce and Excel
+Preferred: Looker and dashboards"
+D11,Entry-Level Data Analyst,"Write warehouse queries for billing operations.
+Required: Snowflake, dbt and SQL
+Preferred: Git and data validation"
+D12,Junior Analytics Associate,"Clean data and review reports for healthcare research.
+Required: SAS and data validation
+Preferred: Python and Excel"
+D13,Data Analyst Intern,"Build and test data pipelines for product research.
+Required: PySpark and Python
+Preferred: SQL and ETL"
+D14,Junior Reporting Analyst,"Present campus survey results.
+Required: SPSS and data visualization
+Preferred: Excel and Tableau"

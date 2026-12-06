@@ -1,0 +1,148 @@
+pair_id,fit,reason
+TEST-001,0,"Warehouse QA supports data integrity, while this role requires a year of marketing data or paid advertising experience and advanced Excel."
+TEST-002,0,Lab ETL work supports data preparation. The internship asks for current enrollment and centers on statistics and predictive modeling.
+TEST-003,0,"The supplier-data internship provides SQL and validation experience, while this banking role expects ten to twelve years of experience."
+TEST-004,0,"The warehouse internship supports Excel reporting, while the role requires five or more years of analytics and a Six Sigma belt."
+TEST-005,0,"The clinical data project shows statistical work, while this senior support role requires five years of related experience and knowledge of energy savings calculations."
+TEST-006,0,"The budgeting project shows source validation, while this role requires five years of related experience and knowledge of energy efficiency measure calculations."
+TEST-007,0,"GA4 and paid search experience are relevant, but the posting requires three years in an analyst role."
+TEST-008,1,Cleaning ridership data with SQL and building a Tableau report on demand patterns give the student a base for KPI and performance analysis.
+TEST-009,0,The campaign dashboard shows marketing analytics exposure. The posting requires three years of analyst experience.
+TEST-010,0,Budget reconciliation and Tableau support reporting and data checks. The broader role expects automation and predictive analysis beyond the profile.
+TEST-011,0,The survey project shows data analysis and communication. Current enrollment and experience building predictive models are unclear.
+TEST-012,0,"The lead handoff project supports reporting, but the translation and parser work requires reading and writing Japanese."
+TEST-013,0,The supplier internship shows validation and Excel skills. The posting requires five years of analytics experience and Six Sigma certification.
+TEST-014,0,"The sales project shows Power BI and modeling, but the role asks for SQL and Tableau and involves statistical analysis."
+TEST-015,0,Python and SQL are relevant to the reporting workflow. The profile gives no evidence of the required year working with marketing data or campaigns.
+TEST-016,0,The sales dashboard is relevant to BI work. The role also calls for technical leadership and hands-on Azure Databricks experience.
+TEST-017,0,The profile shows warehouse record validation and gives no evidence of Japanese reading and writing for taxonomy translation.
+TEST-018,1,"The coursework involved transforming spreadsheet data into a dimensional model and building a Power BI report, both central to this junior reporting job."
+TEST-019,0,"The warehouse placement supports data preparation, but the internship centers on quantitative research and building predictive models."
+TEST-020,0,The ridership report shows SQL and trend analysis. The role expects proven go-to-market experience and Salesforce dashboard proficiency.
+TEST-021,0,"The ridership project shows SQL and reporting on trends, while the posting expects three years of relevant work or an advanced degree."
+TEST-022,0,"The statistics student shows R and data presentation. Extracting operational data with SQL is a central duty, and the profile gives no evidence of it."
+TEST-023,0,Help desk reporting shows SQL and dashboard modeling. The posting also expects Salesforce proficiency and experience analyzing go-to-market performance.
+TEST-024,0,"The research experience supports data quality review. Reading and writing Korean is central to checking classifiers and translating terms, and the profile gives no evidence of that skill."
+TEST-025,0,"The lab ETL and Tableau work is relevant, while the engineering analytics role requires at least three years of work experience or a qualifying graduate degree."
+TEST-026,0,"The survey project shows statistical analysis and Tableau reporting, while the role also expects programming for data workflows and predictive modeling."
+TEST-027,0,"The sales report shows Power BI capability, while the posting requires five or more years of analytics and a Six Sigma belt."
+TEST-028,0,The research ETL work is useful for preparing data. The profile gives no evidence of current enrollment or statistical and predictive modeling.
+TEST-029,0,"Campaign tracking and Looker are relevant to dashboard work, while the role requires three or more years of analyst or similar experience."
+TEST-030,0,"Excel budgeting and Tableau reporting are related to the contract's work, but it requires at least two years of relevant experience."
+TEST-031,0,"The research workflows show Python, SQL and data quality work. The core task of interpreting machine learning model results is unsupported."
+TEST-032,1,Building Power BI reports and modeling KPIs in Excel are directly relevant to improving dashboards for business managers.
+TEST-033,0,The codebook comparison shows attention to data quality. The posting requires Chinese reading and writing to check classifiers and translate terms.
+TEST-034,0,"SPSS survey analysis and a Tableau dashboard are relevant, while the role requires three years or more of analyst or similar experience."
+TEST-035,0,"The nonprofit internship shows SQL, dashboards and reporting. It leaves the role's statistical analysis of large datasets unsupported."
+TEST-036,0,The placement shows SQL and data testing. The posting also expects one to two years of analysis and a statistics or applied math degree or equivalent experience.
+TEST-037,0,Snowflake testing shows SQL experience. The financial role also expects advanced reporting development and knowledge of accounting and finance.
+TEST-038,0,Supplier-data validation is relevant to checking reports. The profile gives no evidence of advanced report development or strong financial and accounting knowledge.
+TEST-039,0,Help desk dashboarding and user documentation match the university's work. The profile leaves the minimum of two years of college coursework or IT experience unclear.
+TEST-040,0,Warehouse validation is relevant to data checks. The profile gives no evidence of Korean reading and writing for the translation work.
+TEST-041,0,"The finance project shows spreadsheet and visualization skills, while the role requires three or more years of analyst or similar experience."
+TEST-042,1,"Building and validating models in Python gives the graduate directly relevant experience for interpreting model results, and the group project adds SQL practice."
+TEST-043,0,The class experiment is relevant to hypothesis testing. The profile shows a graduate and gives no evidence of building predictive models.
+TEST-044,0,"The supplier internship is relevant to cleaning and validating data. This internship is aimed at students entering sophomore through senior year, while the profile shows a graduate."
+TEST-045,0,"Lab ETL and Tableau work are relevant. The role also expects advanced Excel and experience analyzing membership growth and retention, which are unclear from the profile."
+TEST-046,0,"Excel charts and records review are relevant, while the contract requires at least two years of reporting or other relevant work."
+TEST-047,0,"The supplier-data internship shows Excel and data validation, while the role requires two to three years of experience."
+TEST-048,0,"The survey project shows statistical reasoning. The role expects Python and SQL data wrangling and interpretation of machine learning results, which are unclear from the profile."
+TEST-049,0,"The nonprofit internship shows reporting and SQL. The posting targets undergraduates entering sophomore through senior year, while the profile shows a graduate."
+TEST-050,1,"The paid search internship involved measuring conversions and sharing findings, and SQL coursework and Excel reporting support the role's performance analysis."
+TEST-051,0,"Power BI sales coursework is relevant, while the role expects professional go-to-market analysis and Salesforce dashboards."
+TEST-052,0,The campus Tableau dashboard is relevant to reporting. The contract requires two years of relevant experience and uses Power BI.
+TEST-053,0,"The help desk work shows report building and data modeling. The role also expects automated validation and predictive analysis, with no evidence of either."
+TEST-054,0,"The four-month internship shows SQL and dashboarding, while the role requires at least three years of analyst or similar experience."
+TEST-055,0,The survey project demonstrates SPSS and Tableau. The profile gives no evidence of the SQL used to work with relational data in this role.
+TEST-056,0,"Survey cleanup and Tableau are relevant to the work. The posting targets incoming sophomores through seniors, and the profile shows a graduate."
+TEST-057,0,The Tableau survey dashboard shows visualization skills. The profile gives no evidence of SQL expertise or Salesforce work for sales and marketing analysis.
+TEST-058,0,The SAS research assistantship supports reporting and quality checks. It leaves dashboard development and database workflow automation unsupported.
+TEST-059,0,Campaign dashboard work is relevant to reporting. The profile leaves the role's Tableau and statistical analysis requirements unsupported.
+TEST-060,0,"The supplier internship shows SQL and record validation, while the role also expects dashboards, workflow automation and predictive analysis."
+TEST-061,0,Power BI and KPI projects are relevant. The posting expects a student entering sophomore through senior year and prior business internship or healthcare experience.
+TEST-062,0,The budget project shows Tableau and reconciliation. The profile gives no evidence of the SQL and statistical analysis used in the role.
+TEST-063,1,"The clinical survey project used R to clean data, test hypotheses and present findings, giving this statistics student a base for the internship's quantitative research."
+TEST-064,0,The help desk work shows SQL and dimensional modeling. The role is aimed at mid-level and more senior analysts and requires at least two years of SQL experience.
+TEST-065,0,The Power BI project is relevant. The profile gives no evidence of the required prior business internship or healthcare experience.
+TEST-066,0,"Python and SQL coursework support some of the data work. The posting asks for an undergraduate entering sophomore through senior year, and the profile shows a graduate."
+TEST-067,0,"The Power BI and data modeling project fits the assigned work, but the internship requires current university enrollment and the profile shows a graduate."
+TEST-068,0,"The lead handoff project shows Excel use, while the posting requires Korean literacy for testing text and translating taxonomies."
+TEST-069,0,"The course models and validation work are directly relevant. The internship calls for students working toward a degree, and the profile shows a recent graduate."
+TEST-070,0,"SQL and Tableau coursework are relevant, while the posting expects Azure Databricks and experience leading Agile delivery."
+TEST-071,0,"The experiment and Python work show analysis skills, while the role requires three or more years in an analyst or similar role."
+TEST-072,0,Reviewing lead handoffs in Excel is relevant to working with business records. The posting requires five years of analytics and a Six Sigma belt.
+TEST-073,0,"The operations internship shows BigQuery and Looker, while the role asks for Salesforce dashboarding and go-to-market analysis experience."
+TEST-074,0,"SQL tests and Git are relevant to development, but this role expects two years of SQL or Python and experience with marketing APIs."
+TEST-075,0,"The campaign dashboard is relevant, but the posting asks for at least a year of marketing data experience and advanced Excel."
+TEST-076,0,"The labs show data integration and Tableau, while the posting expects Salesforce proficiency and go-to-market analysis experience."
+TEST-077,1,The internship's recurring Power BI dashboards and Excel pivot tables are a practical match for ad hoc and routine reporting.
+TEST-078,0,SAS and codebook checks are relevant to quality review. The central requirement of reading and writing Japanese is unsupported.
+TEST-079,0,Reviewing Salesforce exports gives some database exposure. The role centers on maintaining debt records and requires a year of professional work with data entry.
+TEST-080,0,"The KPI project shows BI reporting and requirements gathering, but the role requires three or more years of analyst or similar experience."
+TEST-081,0,"Ridership SQL and Tableau work are relevant, while this position calls for three or more years of analyst or similar experience."
+TEST-082,0,"BigQuery and Looker campaign work is relevant, while the posting requires two years of SQL and targets experienced analysts."
+TEST-083,0,"Campaign Excel reporting and SQL coursework are relevant. The posting requires a specific graduation cohort, which the profile does not establish."
+TEST-084,1,"The ridership project used SQL to clean records and Tableau to explain demand trends, matching the junior role's data quality and reporting work."
+TEST-085,0,Course models and SQL queries match some of the technical work. The posting requires three or more years of analyst or similar experience.
+TEST-086,0,"The nonprofit internship shows Power BI reporting, while the role requires at least five years of analytics experience and a Six Sigma certification."
+TEST-087,0,"The academic Power BI project matches part of the work, while this role requires five years of experience and Six Sigma certification."
+TEST-088,0,The coursework shows BI reporting and dimensional modeling. The recruiting role requires three or more years of analyst or similar experience.
+TEST-089,0,The Salesforce analysis shows reporting experience. The profile gives no evidence of Chinese literacy for the role's translation and parser work.
+TEST-090,0,"Looker dashboarding transfers to recurring reporting, while the contract requires at least two years of relevant experience."
+TEST-091,0,"PySpark research work is relevant to the big-data tools, but the posting requires three years of proven data work or a qualifying graduate degree."
+TEST-092,0,"The campus ETL work matches data loading and checking. The posting asks for a student entering sophomore through senior year, and the profile shows a graduate."
+TEST-093,0,The economics degree and hypothesis testing are relevant. The intermediate role typically requires at least two years of related work or an advanced degree.
+TEST-094,0,"The budget project shows data checks and dashboards. The posting also requires a prior business internship or healthcare experience, which the profile does not show."
+TEST-095,0,"The budget tracker and dashboard support reporting. The profile gives no evidence of using SQL, which the role expects for getting and manipulating data."
+TEST-096,0,The research ETL work supports the technical duties. The posting requires three or more years of data analyst or similar experience.
+TEST-097,0,The assistantship shows Excel reporting and data validation. The posting requires at least two years of relevant experience and focuses on Excel and Power BI.
+TEST-098,0,"The nonprofit internship shows SQL, recurring reporting and presenting findings. The role also requires Salesforce proficiency and a focus on go-to-market strategy."
+TEST-099,0,"The internship shows report validation, while the core work of translating taxonomies requires reading and writing Chinese."
+TEST-100,0,The help desk work shows SQL and reporting. The profile leaves the required prior business internship or healthcare experience and reimbursement knowledge unclear.
+TEST-101,0,"Campaign reporting and SQL coursework are useful. The internship asks for a student pursuing a degree, while the profile shows a graduate."
+TEST-102,0,The placement supports SQL data work. The profile leaves the two-year coursework or IT experience requirement unclear and gives no evidence of creating reports for users.
+TEST-103,0,"The nonprofit internship matches Excel and Power BI dashboard work, while the posting requires at least two years of relevant experience."
+TEST-104,0,The R survey project shows data preparation and statistical work. The posting explicitly requires two years of SQL experience.
+TEST-105,0,Salesforce exports and Excel support working with sales records. The posting requires SAP experience for maintaining order and customer data.
+TEST-106,0,"The nonprofit internship shows SQL and dashboard work, while the recruiting role requires at least three years of analyst or similar experience."
+TEST-107,0,The internship shows SQL and Looker dashboarding. The profile leaves Tableau and statistical methods unsupported.
+TEST-108,0,Lab ETL and Tableau work are relevant to getting and displaying data. Statistical analysis of complex datasets is unclear from the profile.
+TEST-109,0,"The placement shows testing, Git and cloud warehouse use. The role expects Agile technical leadership and Databricks engineering beyond that work."
+TEST-110,0,"The academic project fits the Excel and Power BI work, while the posting requires at least two years of relevant experience."
+TEST-111,0,"The Python and modeling coursework is relevant, while this intermediate role typically requires two years of related experience or an advanced degree."
+TEST-112,0,The academic KPI project shows reporting skills. The role also expects practical SQL and Salesforce experience to support recurring data pulls.
+TEST-113,0,The modeling coursework is relevant to machine learning. The posting asks for at least three years of data work or a qualifying graduate degree.
+TEST-114,0,"The internship shows dashboarding and documentation. With only four months of work shown, it is unclear whether the student meets the two-year coursework or IT experience minimum."
+TEST-115,1,"The supplier internship used PostgreSQL and Excel to check and correct operational data, a practical base for tracking performance and validating changes."
+TEST-116,0,"Campaign tracking and visualization are useful, while the internship centers on quantitative research and predictive modeling beyond the experience shown."
+TEST-117,0,"The four-month operations internship shows SQL and Looker skills, while the role requires at least two years of SQL experience."
+TEST-118,0,The Python conversion analysis is relevant to spotting trends. The profile gives no evidence of SQL for extracting and preparing data.
+TEST-119,0,SQL and Power BI from the help desk are relevant. The recruiting role requires three or more years of analyst or similar experience.
+TEST-120,0,"The operations internship shows dashboard work in Looker, while this role requires at least a year of marketing data or paid campaign experience."
+TEST-121,0,The Python experiment shows inference and communication. The job centers on interpreting machine learning results and also requires SQL data wrangling.
+TEST-122,0,The Power BI and Excel project is relevant to inventory reporting. The profile leaves the required May 2024 or May 2025 graduation timing unclear.
+TEST-123,0,"The A/B test shows statistical analysis. The role also relies on SQL and Tableau, and the profile gives no evidence of either."
+TEST-124,0,The clinical project shows statistics and visualization. The profile leaves the degree requirement and readiness for operational forecasting and financial modeling unclear.
+TEST-125,0,Weekly Excel reconciliation is relevant to reporting and checking results. The posting requires at least two years of relevant experience.
+TEST-126,0,The lab work shows database and Tableau skills. The posting requires a year of marketing data or paid campaign experience.
+TEST-127,1,"Tracking conversions, compiling Excel reports and explaining funnel performance give the graduate a base for reporting on growth drivers."
+TEST-128,0,The ridership report shows trend analysis and SQL. The profile leaves advanced Excel and experience analyzing growth or retention drivers unclear.
+TEST-129,0,The supplier internship is relevant to investigating data quality. The posting explicitly requires two to three years of experience.
+TEST-130,0,"Help desk work supports dashboarding and SQL. The role also expects statistical analysis on large datasets, which the profile leaves unclear."
+TEST-131,0,"The campus ETL work shows Python and SQL, while the clinical informatics role requires R and two to three years of experience or equivalent."
+TEST-132,0,"The nonprofit internship shows SQL, Excel and reporting. The role also expects workflow automation and predictive modeling beyond the work shown."
+TEST-133,0,Lab ETL and Tableau cover some duties. The role requires at least three years of analyst or similar experience.
+TEST-134,0,The placement gives relevant SQL and validation experience. The work also expects advanced Excel and experience identifying what drives membership growth and retention.
+TEST-135,0,The statistical project is relevant to analysis and visualization. The posting asks for SQL proficiency and one to two years of data analysis experience.
+TEST-136,0,"Reviewing lead handoffs in Excel is related to operations analysis. The posting expects familiarity with writing SQL, which is missing from the profile."
+TEST-137,0,Model validation in Python is relevant. The clinical informatics posting requires R and two to three years of experience or equivalent.
+TEST-138,0,The economics graduate shows Python and statistical analysis. The internship calls for ongoing degree study and SQL for extracting operational data.
+TEST-139,0,"Campaign reporting is relevant to presenting findings. The banking role expects advanced SQL, advanced report development and financial knowledge."
+TEST-140,0,Codebook checks are relevant to validating data. The construction role requires at least five years in analytics and a Six Sigma belt.
+TEST-141,0,Supplier-record validation matches the quality checks. The profile gives no evidence of analyzing membership growth and retention drivers.
+TEST-142,0,The warehouse internship shows reconciliation and reporting. The role expects ten to twelve years of experience and banking expertise.
+TEST-143,1,"The candidate has run SQL queries in coursework and used Excel for campaign reporting, a good base for this entry-level dashboard and query work."
+TEST-144,0,"Statistical analysis in R is relevant, while the posting expects advanced SQL for extracting financial data and knowledge of accounting."
+TEST-145,0,Budget tracking and Tableau help with recurring reporting. The profile leaves experience analyzing what drives membership growth and retention unclear.
+TEST-146,0,The Salesforce export project is relevant to lead reporting. The profile gives no evidence of SQL or Power BI for building and maintaining reports.
+TEST-147,0,The survey project shows statistical analysis and presentation. The role requires two years of professional analytical experience or an equivalent combination of education and work.

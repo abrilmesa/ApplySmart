@@ -1,0 +1,148 @@
+pair_id,fit,reason
+TEST-001,0,The Snowflake placement shows SQL and data checks. The role needs at least a year working with marketing or paid campaign data.
+TEST-002,0,The ETL and Tableau work would help prepare data. The profile does not show current enrollment or experience testing hypotheses and building predictive models.
+TEST-003,0,"Supplier-data checks use related skills, but the role requires 10 to 12 years of experience and a banking background."
+TEST-004,0,The Excel reconciliation internship does not show the required five years of analytics work or a Six Sigma belt.
+TEST-005,0,"The clinical survey project shows statistical analysis, but this role needs five years of related experience and knowledge of energy savings calculations."
+TEST-006,0,"Budget reporting and discrepancy checks are relevant, but the role requires five years of related work and the ability to validate engineering savings formulas."
+TEST-007,0,"The paid search internship fits the subject matter, but the posting requires three years in an analyst role."
+TEST-008,1,"The ridership project shows SQL analysis of trends and a Tableau report, a practical foundation for tracking operational performance."
+TEST-009,0,"The campaign dashboard gives relevant marketing evidence. The posting requires three years in an analyst role, which the profile does not show."
+TEST-010,1,Comparing budget data against source files and building a Tableau dashboard gives this candidate a practical start on data checks and business reporting.
+TEST-011,0,"The survey work supports descriptive analysis, but the posting calls for current quantitative study and evidence of predictive modeling."
+TEST-012,0,"Reading and writing Japanese is central to the classifier checks and translations, and the profile does not establish that skill."
+TEST-013,0,"Supplier-data validation fits part of the work, but the posting requires five years of experience and a Six Sigma yellow or green belt."
+TEST-014,0,"The sales report shows Power BI basics, but the profile does not demonstrate SQL or Tableau for this role's querying and dashboard work."
+TEST-015,0,"The campus ETL work is relevant to reporting infrastructure, but the profile shows no year of marketing data or paid campaign work."
+TEST-016,0,"The Power BI coursework is relevant, but the role asks for Azure Databricks experience and expects the analyst to coach a development team."
+TEST-017,0,"Reading and writing Japanese is central to the classifier checks and translations, and the profile does not establish that skill."
+TEST-018,1,The Power BI sales report and dimensional modeling project are directly relevant to the junior role's report and model maintenance.
+TEST-019,0,"Warehouse testing is useful for preparing data, but the placement gives no evidence of the econometric or predictive modeling central to this internship."
+TEST-020,0,"The ridership project shows SQL and Tableau, but the role requires Salesforce proficiency and experience evaluating go-to-market performance."
+TEST-021,0,"The ridership report fits the SQL and Tableau work, but the profile does not show the expected three years of related work or an advanced degree."
+TEST-022,0,"The R project shows analysis and communication, but the intern's main reporting work requires SQL extraction, which the profile does not show."
+TEST-023,0,"The help-desk dashboard shows SQL and BI skills, but the posting expects Salesforce reporting and a track record in go-to-market analytics."
+TEST-024,0,The role requires reading and writing Korean to check text classifiers and translate job categories. That ability is not shown.
+TEST-025,0,"The ETL and dashboard labs are a start, but the role expects three years of data-centric work experience or a relevant graduate degree with experience."
+TEST-026,0,"The Tableau and SPSS project supports visualization and analysis, but the profile gives little evidence for the SQL and database workflow side of the job."
+TEST-027,0,"The Power BI coursework is relevant, but the role requires five years of analytics experience and a Six Sigma belt."
+TEST-028,0,The Python pipelines could support data preparation. The profile is of a recent graduate and gives no example of building or evaluating predictive models.
+TEST-029,0,"The campaign dashboard shows relevant reporting skills, but the recruiting role requires three years of experience in analytics or a related job."
+TEST-030,0,"Budget reconciliation and dashboarding fit the duties, but the posting requires two years of relevant experience that the profile does not establish."
+TEST-031,0,"The research pipelines show Python, SQL, and quality checks, but the profile lacks evidence of interpreting machine learning results, a central duty."
+TEST-032,1,"The project combined Excel, Power BI, data modeling, and user interviews, which matches the work of improving reports for business users."
+TEST-033,0,"The classification and translation work requires reading and writing Chinese, which the profile does not show."
+TEST-034,0,The Tableau and SPSS project is useful evidence of analysis. The posting still requires three years in a related professional role.
+TEST-035,0,The donor dashboard and SQL joins are relevant. The profile does not show the statistical methods or Tableau proficiency the role lists.
+TEST-036,0,"The Snowflake placement shows SQL, but the posting asks for one to two years of data analysis and the profile gives no evidence of that much experience."
+TEST-037,0,"The SQL testing placement is relevant, but the role expects advanced report development and knowledge of financial and accounting concepts."
+TEST-038,0,"Supplier-side data checks support validation, but the role needs advanced SQL report development and strong financial and accounting knowledge beyond this internship."
+TEST-039,0,"The help-desk dashboard and user guide fit the work well, but the profile gives no duration for the coursework or IT experience needed to establish the 24-month minimum."
+TEST-040,0,The role requires reading and writing Korean to check text classifiers and translate job categories. That ability is not shown.
+TEST-041,0,"Budget reporting covers part of the work, but the candidate does not show the required three years in analytics or a similar role."
+TEST-042,1,"The Python coursework included training models and explaining validation errors. Together with SQL coursework, that is a credible start for interpreting model results in this associate role."
+TEST-043,0,The conversion experiment fits the hypothesis-testing work. The profile shows a completed degree and gives no example of predictive modeling.
+TEST-044,0,"Supplier-data checks fit the internship's cleanup work, but the recent graduate does not show the student or healthcare background or reimbursement knowledge requested."
+TEST-045,0,"SQL and Tableau from the lab projects are useful, but the profile does not show analysis of membership growth, retention, or their drivers."
+TEST-046,0,"The Excel lead-handoff work is useful, but the profile does not show the required two years of reporting experience."
+TEST-047,0,"The supplier-data internship fits the Excel and validation duties, but the posting asks for two to three years of experience that the profile does not show."
+TEST-048,0,"The survey project shows statistical reasoning, but the profile does not show Python and SQL data wrangling or interpretation of machine learning models."
+TEST-049,0,"The nonprofit internship has transferable SQL and reporting, but the profile does not show the required familiarity with payer processes or healthcare reimbursement."
+TEST-050,1,"The paid search internship shows that the candidate can track performance, explain a funnel, and report in Excel. The SQL coursework supports the querying work."
+TEST-051,0,"The Power BI sales project is relevant, but it does not show Salesforce dashboards or experience analyzing go-to-market strategy."
+TEST-052,0,"The campus Tableau dashboard shows reporting skills, but it does not establish the two years of relevant experience required."
+TEST-053,1,"The campus help desk work combines SQL, Power BI, and a dimensional model. That fits the role's reporting and data management duties."
+TEST-054,0,The four-month operations internship does not meet the recruiting team's three-year minimum for related work.
+TEST-055,0,"SPSS and Tableau support analysis and reporting, but the profile gives no evidence of SQL or working with relational databases."
+TEST-056,0,"The survey project supports cleaning and reporting, but the graduate profile does not show healthcare-related study or the required reimbursement knowledge."
+TEST-057,0,"The survey dashboard shows visualization skills, but the profile lacks Salesforce, SQL, and a go-to-market analysis example."
+TEST-058,0,"The SAS assistantship shows statistical reporting and quality checks, but the profile does not show the interactive BI dashboard work the posting asks for."
+TEST-059,0,"The campaign dashboard shows querying and visualization in BigQuery and Looker, but the posting calls for Tableau and statistical analysis skills the profile does not establish."
+TEST-060,0,"Supplier-data cleaning and validation fit part of the work, but the profile gives no example of building BI dashboards for users."
+TEST-061,0,"The KPI project fits part of the work, but the profile shows a completed non-healthcare degree and no evidence of the required payer or reimbursement knowledge."
+TEST-062,0,"The Tableau budget dashboard is relevant, but the profile does not show SQL or the statistical analysis needed to work with larger datasets."
+TEST-063,0,"The R survey project shows sound hypothesis testing. The posting also puts substantial weight on training and evaluating predictive models, which the profile does not show."
+TEST-064,0,"The campus dashboards fit part of the work, but the role is mid-level or higher and requires at least two years of SQL experience."
+TEST-065,0,"The Power BI project supports reporting, but the profile shows neither a prior internship or healthcare experience nor basic knowledge of healthcare reimbursement."
+TEST-066,0,"Python modeling would help with analysis, but the profile does not show the healthcare background or payer reimbursement knowledge the internship calls for."
+TEST-067,0,"The project fits the Power BI and schema work, but the internship requires current university enrollment and the profile describes a recent graduate."
+TEST-068,0,The role requires reading and writing Korean to check text classifiers and translate job categories. That ability is not shown.
+TEST-069,0,"The scikit-learn coursework is a good match for model evaluation, but the posting requires a degree in progress and the profile describes a recent graduate."
+TEST-070,0,The SQL and Tableau project does not show the Azure Databricks work or development team support this role requires.
+TEST-071,0,"The conversion analysis shows Python and statistics, but the profile does not show three years of relevant work experience."
+TEST-072,0,The lead-handoff project does not establish the required five years of analytics experience or a Six Sigma belt.
+TEST-073,0,Looker and BigQuery work is relevant to dashboarding. The profile does not show Salesforce proficiency or experience analyzing a go-to-market strategy.
+TEST-074,0,"The placement shows SQL testing and Git, but the role requires two years of SQL or Python plus work with marketing APIs. The profile establishes neither."
+TEST-075,0,"GA4 and the campaign dashboard are directly relevant, but the profile gives no evidence of a full year working with marketing data."
+TEST-076,0,"The student labs show data integration and Tableau, but this role calls for proven go-to-market analytics and Salesforce reporting."
+TEST-077,1,The monthly Power BI dashboard and Excel pivot tables show the core reporting skills needed to maintain dashboards and handle requests.
+TEST-078,0,"Reading and writing Japanese is central to the classifier checks and translations, and the profile does not establish that skill."
+TEST-079,0,"The main duties are entering and maintaining debt records, and the profile does not show the required year of professional data-entry experience."
+TEST-080,0,"The KPI project is relevant to reporting, but Meraki asks for at least three years of related professional experience."
+TEST-081,0,"SQL and Tableau coursework support the dashboard duties, but the role requires three years of experience in analytics or a similar job."
+TEST-082,0,"Looker and BigQuery are relevant, but the profile does not establish two years of SQL use for this mid-level or higher role."
+TEST-083,0,"Campaign reporting and SQL coursework transfer to the reporting duties, but the profile does not establish the specified graduation window for the internship."
+TEST-084,1,"The ridership project shows SQL, data cleaning, trend analysis, and Tableau reporting, all directly relevant to this junior role."
+TEST-085,0,The coursework shows Python modeling and SQL exposure. The profile does not meet the recruiting role's three-year experience minimum.
+TEST-086,0,The donor dashboard is relevant to reporting. The role still requires five years of analytics work and a Six Sigma yellow or green belt.
+TEST-087,0,The Power BI and modeling project does not establish five years of experience or a Six Sigma yellow or green belt.
+TEST-088,0,"The sales report is coursework, and the posting requires three years of experience in an analyst or similar role."
+TEST-089,0,"The classification and translation work requires reading and writing Chinese, which the profile does not show."
+TEST-090,0,"The Looker campaign report is relevant, but the posting calls for at least two years of related experience."
+TEST-091,0,"The campus PySpark work fits some of the pipeline duties, but it does not establish the three years of data-centric work this role expects."
+TEST-092,0,"The research pipelines and duplicate checks fit the data preparation, but the profile does not show healthcare reimbursement knowledge or the listed student or healthcare degree background."
+TEST-093,0,"Conversion analysis shows relevant Python and statistics, but the profile does not establish the two years of related experience expected for the intermediate research role."
+TEST-094,0,"The finance student has relevant Excel and dashboard experience. The posting also requires prior internship or healthcare experience and basic reimbursement knowledge, which the profile does not show."
+TEST-095,0,"The budget tracker and dashboard fit the reporting work, but the profile gives no evidence of the SQL analysis the role asks for."
+TEST-096,0,"The research pipelines show Python and SQL, but the campus work does not establish the required three years of relevant experience."
+TEST-097,0,"The SAS tables and Excel reporting fit some of the work, but the profile does not show two years of relevant experience."
+TEST-098,0,"Donor reporting and SQL joins are useful background, but the role expects Salesforce dashboard work and experience evaluating go-to-market strategy."
+TEST-099,0,"The classification and translation work requires reading and writing Chinese, which the profile does not show."
+TEST-100,0,"The campus help-desk work shows useful reporting skills, but there is no evidence of the basic reimbursement and payer knowledge this internship requires."
+TEST-101,0,"The campaign reporting and SQL coursework are relevant. The listing asks for a student pursuing a quantitative degree, and the profile describes a graduate."
+TEST-102,0,The placement shows useful SQL and documentation. The profile does not establish 24 months of college coursework or qualifying IT work.
+TEST-103,0,"The internship shows a good match on Excel and Power BI, but the profile gives no evidence of the required two years of experience."
+TEST-104,0,"Clinical survey work supports statistical analysis, but the role requires at least two years of SQL experience and the profile shows only R."
+TEST-105,0,"The Excel and lead-handoff work is adjacent, but updating and validating order data requires SAP experience that the profile does not show."
+TEST-106,0,"The nonprofit internship shows dashboarding and SQL, but the posting requires three years in an analyst or similar role."
+TEST-107,0,Fixing a SQL join and building Looker dashboards show useful reporting skills. The profile does not establish Tableau proficiency or statistical analysis.
+TEST-108,0,"PostgreSQL and Tableau are a good technical match, but the student labs do not show the statistical analysis that is central to this role."
+TEST-109,0,"Snowflake and dbt testing transfer to data validation, but the role needs Azure Databricks experience and technical leadership beyond a supervised placement."
+TEST-110,0,"The Power BI and Excel project directly relates to the job, but the posting requires two years of relevant experience."
+TEST-111,0,"Model development coursework is relevant, but the profile does not establish the intermediate role's two years of related experience or equivalent."
+TEST-112,0,"The KPI and Power BI project supports dashboard reporting, but the posting requires practical Salesforce and SQL experience. The profile does not show either."
+TEST-113,0,"Course models are relevant to the modeling work, but the profile falls short of the stated three years of data-centric work experience."
+TEST-114,0,"The dashboard and metrics glossary fit the work, but the only specific duration shown is a four-month internship, short of the posting's 24-month threshold."
+TEST-115,1,"The supplier-data internship shows practical SQL, Excel, and data checks, plus experience working with staff to resolve problems. That carries over to operational analysis."
+TEST-116,0,Campaign tracking and funnel dashboards do not provide evidence of the econometric analysis or model training this internship involves.
+TEST-117,0,A Looker dashboard and SQL fix from a four-month internship do not establish the required two years of SQL experience.
+TEST-118,0,"Python and the A/B test fit the analysis side, but the posting asks for SQL proficiency to extract data and the profile does not show it."
+TEST-119,0,"The campus help desk shows practical SQL and Power BI, but the role requires three years of related experience."
+TEST-120,0,The four-month operations internship shows dashboarding and SQL. The role requires at least a year of marketing or paid advertising data work.
+TEST-121,0,"The A/B test and pandas work fit the statistics side, but the role centers on machine learning results and expects SQL wrangling that the profile does not show."
+TEST-122,0,"Excel and Power BI are relevant, but the profile does not establish the specified graduation window or experience applying retail math."
+TEST-123,0,"The conversion analysis and hypothesis testing are relevant, but there is no SQL or Tableau evidence for the role's querying and dashboard duties."
+TEST-124,0,"The R project shows statistical analysis and presentation skills, but the profile does not establish a completed degree or comparable experience for operations forecasting."
+TEST-125,0,"Weekly Excel reconciliation is relevant to checking reports, but one internship does not establish the required two years of experience."
+TEST-126,0,"The Tableau and ETL lab work helps with reporting, but it does not show the required year of marketing or advertising analytics."
+TEST-127,0,"The campaign funnel analysis is relevant to acquisition, but it does not show experience explaining retention or membership growth, a minimum qualification."
+TEST-128,0,"The ridership project shows trend reporting, but it does not show analysis of membership growth and retention drivers."
+TEST-129,0,"Excel and supplier-data validation are relevant, but the position requires two to three years of experience and the profile shows a single internship."
+TEST-130,0,The help-desk project shows SQL and Power BI. The profile does not show Tableau or the statistical work this job involves.
+TEST-131,0,"The campus pipelines show Python, SQL, and quality checks. The clinical role also asks for R and two to three years of experience or equivalent, which the profile does not show."
+TEST-132,1,"The nonprofit internship involved SQL joins, Excel analysis, and a recurring Power BI report, all relevant to the reporting and data work in this entry-level role."
+TEST-133,0,"The lab ETL and dashboard work is relevant, but the posting requires three years in an analyst or comparable role."
+TEST-134,0,"The Snowflake tests support data validation, but the role requires experience analyzing membership growth and retention, which the placement does not show."
+TEST-135,0,"The R project supports analysis and presentations, but it does not show SQL or the one to two years of analysis experience the description asks for."
+TEST-136,0,"Reviewing lead handoffs in Excel is relevant, but there is no SQL evidence for the role's data analysis work."
+TEST-137,0,"The Python and SQL coursework is relevant, but the role requires R and two to three years of experience or equivalent for clinical research data."
+TEST-138,0,"The A/B test and Python analysis are useful, but the posting asks for current degree enrollment and SQL for extracting report data. The profile establishes neither."
+TEST-139,0,"The campaign reports show business communication, but one SQL class and a marketing internship do not establish advanced SQL or financial reporting knowledge."
+TEST-140,0,"The SAS assistantship shows data checks and reporting, but the posting requires five years of analytics experience and a Six Sigma belt."
+TEST-141,0,"Supplier-data validation fits the reporting checks, but the profile does not show the required experience analyzing membership growth and retention trends."
+TEST-142,0,The warehouse reconciliation internship is far short of the 10 to 12 years and banking background requested.
+TEST-143,1,The posting centers on running SQL queries and understanding dashboards. SQL coursework and experience reporting campaign results in Excel provide a credible starting point.
+TEST-144,0,"Clinical survey statistics transfer to analysis, but the profile gives no evidence of the advanced SQL or financial and accounting knowledge needed for this role."
+TEST-145,0,"The budget tracker and Tableau work are relevant, but the profile does not show experience analyzing membership growth and retention drivers."
+TEST-146,0,The Salesforce exports and Excel charts fit part of the work. The profile does not show the SQL or Power BI experience needed for recurring reports.
+TEST-147,0,"The clinical survey project shows statistical analysis and presentation, but does not establish the two years of professional analytical experience or equivalent requested."

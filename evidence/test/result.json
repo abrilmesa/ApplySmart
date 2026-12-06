@@ -1,0 +1,9 @@
+{
+  "selected_on_dev": "weighted",
+  "dev_weighted_minus_keyword": 0.04,
+  "split": "test",
+  "weighted_minus_keyword": 0.04,
+  "pair_agreement": 0.9659863945578231,
+  "judged_pairs": 147,
+  "selected_method_passed_test_criterion": false
+}

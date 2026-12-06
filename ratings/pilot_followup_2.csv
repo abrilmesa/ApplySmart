@@ -1,0 +1,8 @@
+pair_id,fit,reason
+DEV-007,0,"The retail internship provides reporting experience, and the contract requires at least two years of relevant work."
+DEV-010,1,The information systems degree and campus Power BI project provide a solid base for building reports for university teams.
+DEV-021,0,"The posting asks for an undergraduate entering their sophomore through senior year, and the profile is a recent graduate."
+DEV-028,0,The internship shows retail sales reporting. The role expects experience evaluating go-to-market strategy and building dashboards in Salesforce.
+DEV-035,0,"The profile gives no evidence of reading and writing Korean, which is essential for translating taxonomies and testing text classifiers."
+DEV-036,0,The internship shows SQL reporting and record reconciliation. It leaves unclear whether the student can apply statistical methods to large datasets.
+DEV-037,0,The campus project shows Power BI skills. The role requires five years of analytics experience and a Six Sigma certification.

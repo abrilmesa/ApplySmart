@@ -1,0 +1,40 @@
+pair_id,fit,reason
+DEV-001,0,"Warehouse testing supports data preparation, but the internship centers on statistical research and building predictive models."
+DEV-002,0,The posting requires three years in an analyst role and prior marketing analysis. The profile shows a data quality internship.
+DEV-003,0,"The retail internship shows reporting and SQL, while the recruiting role requires three or more years of analyst or similar experience."
+DEV-004,0,"The campus Power BI project shows dashboard skills, and the recruiting role requires three or more years of analyst or similar experience."
+DEV-005,0,"Snowflake testing and Git are relevant, but leading Agile delivery and optimizing Azure Databricks work are beyond the experience shown."
+DEV-006,0,"The economics degree and Python coursework are relevant, but the intermediate role typically requires two years of related experience."
+DEV-007,1,"The retail internship combined Excel reconciliation, SQL and Tableau reporting for managers, which translates to monitoring operating performance."
+DEV-008,0,Survey analysis in R and Python coursework do not demonstrate the required military intelligence or related experience for this lead role.
+DEV-009,0,"The profile shows statistical analysis and Python coursework, but the internship relies on extracting data in SQL and asks for current enrollment."
+DEV-010,0,"The campus dashboard is relevant to reporting, but Tier III support requires three to five years of analyst experience and an active Secret clearance."
+DEV-011,0,"Campaign funnel work is relevant, but the posting asks for a year of marketing data experience and advanced SQL and Excel."
+DEV-012,0,"The Power BI project is a starting point, but the AVP role asks for three to five years of quantitative work and financial industry experience."
+DEV-013,0,"The campus campaign experiment is relevant to testing, but the internship centers on quantitative research and building and evaluating predictive models."
+DEV-014,0,"The inventory project shows SQL and Power BI, but it leaves the role's required Tableau proficiency and statistical analysis work unsupported."
+DEV-015,0,"Campaign reporting with GA4 and Looker is relevant to dashboards, but the recruiting role requires three or more years of analyst or similar experience."
+DEV-016,0,The SQL and Power BI project leaves the role's three years of analytics and pharmacy claims experience requirements unmet.
+DEV-017,0,"Warehouse validation is relevant to the intern's quality checks, but the profile gives no evidence of the required degree enrollment or reimbursement basics."
+DEV-018,0,Retail SQL and dashboard experience do not establish the required military intelligence or related experience for this naval integration lead role.
+DEV-019,0,"R and pandas support the statistical analysis, but the profile gives no evidence of SQL for querying relational data or Tableau for dashboards."
+DEV-020,0,"The retail internship shows SQL and reporting, but the role requires three years of analysis and prior pharmacy claims experience."
+DEV-021,0,"The campus Power BI and SQL project is relevant to reporting, but the role expects Agile technical leadership and hands-on Azure Databricks experience."
+DEV-022,1,Reconciling retail records in Excel and building a dashboard give the student a practical base for the internship's data checks and reporting.
+DEV-023,0,"Warehouse testing is relevant to data integrity, but the operations reporting role explicitly requires three years in an analyst role."
+DEV-024,0,"The work centers on entering and maintaining debt records, and the profile describes campaign analysis without the required professional data entry experience."
+DEV-025,0,"The retail internship shows SQL and Tableau, but the data platform role needs six or more years of database experience and project oversight."
+DEV-026,0,"R survey analysis and pandas coursework are relevant, but the bioinformatics role requires two to three years of experience or equivalent and SQL."
+DEV-027,0,"Warehouse testing supports data quality work, but the profile gives no evidence of statistical interpretation of machine learning results or Python coding."
+DEV-028,0,"The retail internship supports dashboarding and data validation, but the broader role calls for automation and predictive analysis beyond the work shown."
+DEV-029,0,"SQL and Snowflake are relevant to reporting, but the role requires advanced Excel and at least a year of marketing data or paid campaign experience."
+DEV-030,0,"Statistical inference and Python coursework cover part of the work, but the recruiting role requires three or more years of analyst or similar experience."
+DEV-031,0,The posting requires ten to twelve years of experience and banking domain expertise. The profile shows a data quality internship.
+DEV-032,0,"A campus Power BI report and SQL snapshots transfer to dashboard work, but the posting expects Salesforce proficiency and go-to-market analysis experience."
+DEV-033,0,"Economics coursework provides a statistical foundation, but the profile leaves model training and evaluation and current degree enrollment unclear."
+DEV-034,0,"Looker funnel analysis is relevant to visualization, but the role needs six or more years of database experience and technical delivery oversight."
+DEV-035,0,"Looker campaign reporting is relevant, but the contract requires at least two years of experience and centers on Excel and Power BI."
+DEV-036,1,Weekly sales reconciliation and a Tableau dashboard for managers give the student a practical base for validating and producing recurring growth reports.
+DEV-037,0,"The inventory project demonstrates SQL and Power BI, but the role explicitly requires two or more years of SQL and targets mid-level or more senior analysts."
+DEV-038,0,"Survey inference and pandas coursework are relevant, but the role centers on interpreting machine learning model results and requires SQL data wrangling."
+DEV-039,0,"Warehouse QA and SQL support part of the work, but clinical informatics requires Python and R and two to three years of experience or equivalent."

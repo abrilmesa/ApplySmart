@@ -1,0 +1,8 @@
+pair_id,fit,reason
+DEV-007,0,"The retail internship involved similar reporting, but the posting requires at least two years of relevant experience and the profile only shows one internship."
+DEV-010,1,"The information systems degree covers the coursework requirement, and the campus Power BI project is a good example of the dashboard work."
+DEV-021,0,"The campus dashboard is relevant, but the internship asks for current undergraduates or a healthcare-related degree. The profile shows a completed information systems degree."
+DEV-028,0,The retail internship shows sales reporting in SQL and Tableau. The role expects Salesforce dashboard experience and a track record analyzing go-to-market strategy.
+DEV-035,0,Reading and writing Korean is central to checking classifiers and translating job categories. The profile gives no evidence of that language skill.
+DEV-036,0,"The internship shows SQL, Tableau, and careful data checking. It gives no example of the statistical analysis the role uses to find and explain trends."
+DEV-037,0,"The Power BI project is relevant, but the posting requires five years of analytics experience and a Six Sigma yellow or green belt. The profile shows neither."

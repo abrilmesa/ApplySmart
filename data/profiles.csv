@@ -1,0 +1,26 @@
+resume_id,split,profile_type,resume_text
+P01,dev,Reporting,"Final-year business student. In a retail internship, reconciled weekly sales records in Excel, wrote SQL joins and built a Tableau dashboard for store managers."
+P02,dev,BI,Recent information systems graduate. Built a Power BI report with DAX and a star schema for a campus inventory project. Used SQL to load monthly snapshots.
+P03,dev,Marketing,"Communications student. Used Google Analytics 4 and Looker to review campaign funnels, and documented an A/B test for a student organization. Basic Excel."
+P04,dev,Quantitative,"Recent economics graduate. Cleaned survey data in RStudio, ran statistical inference and explained results. Wrote Python notebooks using pandas for coursework."
+P05,dev,Data operations,"Completed a data quality internship. Used SQL, Snowflake and dbt to test warehouse tables, tracked issues with colleagues and kept changes in Git."
+P06,test,Reporting,"Business graduate with a nonprofit internship. Prepared Excel pivot tables, used SQL joins to group donors and built a monthly Power BI dashboard. Presented findings to fundraising staff."
+P07,test,Reporting,"Final-year finance student. Built an Excel budget tracker and a Tableau dashboard, checked discrepancies against source files and wrote short notes for department managers."
+P08,test,Reporting,Recent management graduate. Reconciled weekly Excel reports during a warehouse internship and documented data validation procedures. Most analysis was descriptive.
+P09,test,Reporting,Sociology graduate. Cleaned questionnaire data and analyzed responses in SPSS. Designed a Tableau dashboard and presented trends to a campus committee.
+P10,test,Reporting,"Senior economics student. Built SQL queries from open ridership data, cleaned outliers and produced a Tableau report on seasonal demand. Used Git for version history."
+P11,test,BI,"Information systems student. Used SQL and Power BI at a campus help desk. Built DAX measures, designed a star schema and wrote a guide for dashboard users."
+P12,test,BI,"Recent business analytics graduate. Used Power BI, Excel and data modeling in an academic project. Prepared monthly key performance indicators and interviewed users about their reporting needs."
+P13,test,BI,Computer science graduate. Built ETL jobs feeding a PostgreSQL database and used Tableau for project dashboards. Wrote documentation and tracked bugs. Experience is mainly in student labs.
+P14,test,BI,Student with a four-month operations internship. Built Looker dashboards from BigQuery tables and fixed a broken SQL join. Created a glossary of frequently used business metrics.
+P15,test,BI,Final-year information systems student. Created a visual sales report in Power BI and transformed a spreadsheet into a dimensional model. Experience is limited to coursework.
+P16,test,Marketing,"Marketing graduate with a paid search internship. Tracked campaign conversions in GA4, created Excel reports and used SQL for a coursework project. Presented one customer funnel analysis."
+P17,test,Marketing,Communications student. Tracked web event data using Google Analytics 4. Used BigQuery and Looker to build a dashboard after a campaign and annotated tracking gaps.
+P18,test,Marketing,Economics graduate. Used Python and pandas to analyze conversion behavior. Ran hypothesis testing for an A/B test in class and prepared a short marketing recommendation.
+P19,test,Marketing,Business student. Used Salesforce exports and Excel to review lead handoffs. Built charts for a volunteer organization and wrote a case study about email engagement.
+P20,test,Quantitative,"Statistics student. Cleaned clinical survey data, wrote R programming scripts and checked assumptions for hypothesis testing. Presented findings with ggplot2 in a team project."
+P21,test,Quantitative,"Recent math graduate. Used Python, pandas and scikit-learn to build course models, then summarized validation errors. Wrote SQL queries for one group assignment."
+P22,test,Quantitative,Public policy graduate. Used SAS in a research assistantship to build summary tables and checked data quality against a codebook. Used Excel to share results.
+P23,test,Data operations,"Data analytics certificate student. Wrote SQL tests for Snowflake tables, used dbt to document models and submitted fixes through Git. Work was a supervised placement."
+P24,test,Data operations,Recent computing graduate. Built small ETL workflows with PySpark and Python for a campus research group. Used SQL to check duplicates and documented data quality rules.
+P25,test,Data operations,"New analytics graduate. Used PostgreSQL, Excel and data validation checks to clean supplier records for an internship. Documented missing fields and coordinated corrections with staff."

@@ -1,0 +1,11 @@
+profile_type,method,size,mean
+BI,keyword,5,0.04
+BI,weighted,5,0.08
+Data operations,keyword,3,0.0
+Data operations,weighted,3,0.06666666666666667
+Marketing,keyword,4,0.1
+Marketing,weighted,4,0.05
+Quantitative,keyword,3,0.0
+Quantitative,weighted,3,0.06666666666666667
+Reporting,keyword,5,0.04
+Reporting,weighted,5,0.12000000000000002

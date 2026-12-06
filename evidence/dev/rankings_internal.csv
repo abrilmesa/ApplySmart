@@ -1,0 +1,51 @@
+resume_id,method,rank,job_id,title,score,matched_skills,required_skills_not_detected
+P01,keyword,1,3901937798,Data Analyst Intern,4,"Dashboards, Excel, SQL, Tableau",
+P01,keyword,2,3906230754,Data Analyst,4,"Dashboards, Excel, SQL, Tableau",
+P01,keyword,3,3906246968,Data Analyst,4,"Dashboards, Excel, SQL, Tableau","Data visualization, ETL, Looker, Machine learning, Pandas, Power BI, Python, Statistics"
+P01,keyword,4,3891093340,"Data Analyst (Go-To-Market Team) - Hybrid / Atlanta, GA",3,"Dashboards, SQL, Tableau",
+P01,keyword,5,3894861605,Business Analytics Associate,3,"Excel, SQL, Tableau",Python
+P01,weighted,1,3906246968,Data Analyst,6,"Dashboards, Excel, SQL, Tableau","Data visualization, ETL, Looker, Machine learning, Pandas, Power BI, Python, Statistics"
+P01,weighted,2,3894861605,Business Analytics Associate,5,"Excel, SQL, Tableau",Python
+P01,weighted,3,3898165862,"Data Analyst, Medicare Sales & Retention",5,"Excel, SQL, Tableau",
+P01,weighted,4,3884807500,Reporting Analyst - 79249,4,"Dashboards, Excel",Data visualization
+P01,weighted,5,3898177207,RCM Data Analyst,4,"Dashboards, SQL, Tableau",Data visualization
+P02,keyword,1,3891093340,"Data Analyst (Go-To-Market Team) - Hybrid / Atlanta, GA",2,"Power BI, SQL",
+P02,keyword,2,3898166023,Data Analyst,2,"Power BI, SQL",
+P02,keyword,3,3898177207,RCM Data Analyst,2,"Power BI, SQL","Dashboards, Data visualization"
+P02,keyword,4,3901937798,Data Analyst Intern,2,"Power BI, SQL",
+P02,keyword,5,3902866672,Data Analyst - Remote,2,"Data modeling, SQL","Machine learning, Statistics"
+P02,weighted,1,3906246968,Data Analyst,4,"Power BI, SQL","Data visualization, ETL, Looker, Machine learning, Pandas, Python, Statistics, Tableau"
+P02,weighted,2,3902866672,Data Analyst - Remote,3,"Data modeling, SQL","Machine learning, Statistics"
+P02,weighted,3,3889413788,Remote Data Analyst,2,Power BI,"Data quality, Excel"
+P02,weighted,4,3889414779,Data Analyst -AITS (Hybrid/Remote),2,SQL,
+P02,weighted,5,3891093340,"Data Analyst (Go-To-Market Team) - Hybrid / Atlanta, GA",2,"Power BI, SQL",
+P03,keyword,1,3901983526,Data Science & Analytics Intern - Summer 2024,2,"Experimentation, GA4","Python, Statistics"
+P03,keyword,2,3902343817,Digital Media Data Analyst,2,"Excel, Looker","BigQuery, ETL, Python, Snowflake"
+P03,keyword,3,3906246968,Data Analyst,2,"Excel, Looker","Data visualization, ETL, Machine learning, Pandas, Power BI, Python, SQL, Statistics, Tableau"
+P03,keyword,4,3884807500,Reporting Analyst - 79249,1,Excel,"Dashboards, Data visualization"
+P03,keyword,5,3884847999,Data Analyst (Korean),1,Excel,
+P03,weighted,1,3901983526,Data Science & Analytics Intern - Summer 2024,3,"Experimentation, GA4","Python, Statistics"
+P03,weighted,2,3902343817,Digital Media Data Analyst,3,"Excel, Looker","BigQuery, ETL, Python, Snowflake"
+P03,weighted,3,3906246968,Data Analyst,3,"Excel, Looker","Data visualization, ETL, Machine learning, Pandas, Power BI, Python, SQL, Statistics, Tableau"
+P03,weighted,4,3884807500,Reporting Analyst - 79249,2,Excel,"Dashboards, Data visualization"
+P03,weighted,5,3888937935,Data Analyst,2,Excel,
+P04,keyword,1,3901983526,Data Science & Analytics Intern - Summer 2024,4,"Pandas, Python, R, Statistics",Experimentation
+P04,keyword,2,3906246968,Data Analyst,3,"Pandas, Python, Statistics","Data visualization, ETL, Looker, Machine learning, Power BI, SQL, Tableau"
+P04,keyword,3,3891852983,Business Analytics Intern,2,"Python, Statistics",
+P04,keyword,4,3898177207,RCM Data Analyst,2,"Python, Statistics","Dashboards, Data visualization"
+P04,keyword,5,3900940786,Intermediate Data Analyst,2,"Pandas, Python",
+P04,weighted,1,3901983526,Data Science & Analytics Intern - Summer 2024,6,"Pandas, Python, R, Statistics",Experimentation
+P04,weighted,2,3906246968,Data Analyst,6,"Pandas, Python, Statistics","Data visualization, ETL, Looker, Machine learning, Power BI, SQL, Tableau"
+P04,weighted,3,3902802811,Associate Data Analyst,4,"Python, Statistics","Data cleaning, Machine learning, SQL"
+P04,weighted,4,3904991267,Data Analyst - Programmer (Department of Translational Medicine and Human Genetics),4,"Python, R","Machine learning, SQL"
+P04,weighted,5,3900940786,Intermediate Data Analyst,3,"Pandas, Python",
+P05,keyword,1,3898166023,Data Analyst,2,"Git, SQL",
+P05,keyword,2,3900080554,Data Analyst,2,"Data quality, SQL",
+P05,keyword,3,3901937798,Data Analyst Intern,2,"Data quality, SQL",
+P05,keyword,4,3901983526,Data Science & Analytics Intern - Summer 2024,2,"SQL, Snowflake","Experimentation, Python, Statistics"
+P05,keyword,5,3902343817,Digital Media Data Analyst,2,"SQL, Snowflake","BigQuery, ETL, Looker, Python"
+P05,weighted,1,3902343817,Digital Media Data Analyst,3,"SQL, Snowflake","BigQuery, ETL, Looker, Python"
+P05,weighted,2,3902802811,Associate Data Analyst,3,"Data quality, SQL","Data cleaning, Machine learning, Python, Statistics"
+P05,weighted,3,3904711201,"Data Analyst, Marketing",3,"Data quality, SQL","GA4, Statistics"
+P05,weighted,4,3904712149,"Data Analyst, Operations",3,"Data quality, SQL",Statistics
+P05,weighted,5,3904991267,Data Analyst - Programmer (Department of Translational Medicine and Human Genetics),3,"Data quality, SQL","Machine learning, Python, R"

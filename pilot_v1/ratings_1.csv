@@ -1,0 +1,40 @@
+pair_id,fit,reason
+DEV-001,0,"Warehouse testing supports data quality, but the internship centers on econometric studies and predictive modeling that the profile does not show."
+DEV-002,0,The posting requires three years in an analyst role and prior marketing analysis. The profile shows a data quality internship.
+DEV-003,0,"The sales dashboard and SQL joins are relevant, but the posting requires at least three years of related professional experience."
+DEV-004,0,The campus Power BI project shows reporting skills. Meraki requires three years of relevant experience and hands-on Python.
+DEV-005,0,"Snowflake and dbt testing offer a useful foundation, but the role calls for Azure Databricks experience and technical coaching of a development team."
+DEV-006,0,"The economics degree and Python coursework are relevant, but the profile lacks the related experience expected for this intermediate research role."
+DEV-007,1,"Weekly sales reconciliation, SQL joins, and a dashboard for store managers transfer directly to KPI tracking and operational analysis."
+DEV-008,0,The subject matter expert role requires a Secret clearance and three years of military intelligence or related experience. The profile shows academic analysis.
+DEV-009,0,"The intern extracts data in SQL as a core responsibility. The profile shows analysis in R and pandas, with no evidence of SQL querying."
+DEV-010,0,"The Power BI project is relevant to reporting, but the role requires an active Secret clearance and three to five years of analyst experience."
+DEV-011,0,"Campaign funnel work is relevant, but the profile does not show the required year of marketing data work or advanced SQL and Excel."
+DEV-012,0,A campus Power BI report does not establish the three to five years of quantitative work and financial industry experience expected at AVP level.
+DEV-013,0,The profile shows campaign measurement and A/B test documentation. The internship requires evidence of statistical modeling and training or evaluating predictive models.
+DEV-014,0,"The inventory project shows SQL and dashboarding, but the profile does not establish Tableau proficiency or similar analyst experience for this role."
+DEV-015,0,Recruiting analytics requires three years of relevant experience. The profile shows campaign analysis for a student organization.
+DEV-016,0,"The SQL and Power BI project is relevant, but the posting requires three years of analytical experience and a year working with pharmacy claims and enrollment data."
+DEV-017,0,"Warehouse quality checks transfer to the internship, but the profile does not establish current student eligibility or the required understanding of healthcare reimbursement."
+DEV-018,0,Retail sales reporting does not provide the required clearance or three years of military intelligence or related experience.
+DEV-019,0,"Survey analysis in R supports the statistical work, but no SQL or Tableau experience is shown for the role's querying and dashboard duties."
+DEV-020,0,"Retail reporting is relevant to SQL analysis, but the role requires three years of analytics work and a year of pharmacy claims and enrollment experience."
+DEV-021,0,"The Power BI and SQL project is relevant, but the technical lead duties require Azure Databricks and development team support beyond the campus project."
+DEV-022,0,The retail internship supports reconciliation and reporting. The profile does not show the basic knowledge of payer processes and reimbursement listed as required.
+DEV-023,0,"Warehouse validation is relevant, but the operations lead for reporting requests must have three years in an analyst role."
+DEV-024,0,The main work is clerical debt record entry and maintenance. The posting also requires a year of professional work that includes data entry.
+DEV-025,0,"SQL joins and a dashboard show relevant skills, but the contract requires six years of database work and responsibility for large technical projects."
+DEV-026,0,"R and Python coursework transfer to data cleaning, but the profile does not establish the required two to three years of experience or SQL skills."
+DEV-027,0,The warehouse internship shows SQL and data quality. The central work calls for statistical interpretation of machine learning results and Python coding.
+DEV-028,1,"The 0–2 year role centers on dashboarding, data checks, and stakeholder reporting, all supported by the retail sales internship."
+DEV-029,0,"SQL and cloud warehouse testing are relevant, but the profile does not show the required year working with marketing data or paid advertising."
+DEV-030,0,"Statistics and Python coursework are relevant, but the recruiting team requires at least three years of similar work experience."
+DEV-031,0,"Warehouse data validation overlaps with the work, but the position asks for 10 to 12 years of experience and a banking background."
+DEV-032,0,"The Power BI and SQL project supports reporting, but the role requires Salesforce proficiency and proven go-to-market analytics experience."
+DEV-033,0,"Economics, R, and pandas support the research work, but the profile shows neither current degree enrollment nor predictive model development."
+DEV-034,0,"Looker reporting is relevant, but the posting requires six years of database experience and fluency in SQL for large project delivery."
+DEV-035,0,The posting requires at least two years of relevant experience and reporting in Excel and Power BI. The profile shows Looker and basic Excel.
+DEV-036,0,"The retail internship supports Excel, Tableau, and data validation, but it does not show the required analysis of membership growth and retention drivers."
+DEV-037,0,"The campus report shows SQL and dimensional modeling, but this mid-level or higher role requires at least two years of SQL experience."
+DEV-038,0,"Statistical inference and pandas are relevant, but the posting calls for SQL data wrangling and interpreting machine learning model results."
+DEV-039,0,"Warehouse testing supports data quality, but clinical research pipeline work requires Python, R, and two to three years of experience or equivalent."

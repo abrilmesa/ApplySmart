@@ -1,0 +1,11 @@
+resume_id,method,slots_filled,good_fits,fits_rater_a,fits_rater_b,either_rater_good_fits,precision_at_5,precision_rater_a,precision_rater_b,precision_either_rater,profile_type
+P01,keyword,5,0,1,1,2,0.0,0.2,0.2,0.4,Reporting
+P01,weighted,5,1,1,2,2,0.2,0.2,0.4,0.4,Reporting
+P02,keyword,5,0,0,0,0,0.0,0.0,0.0,0.0,BI
+P02,weighted,5,0,0,0,0,0.0,0.0,0.0,0.0,BI
+P03,keyword,5,0,0,0,0,0.0,0.0,0.0,0.0,Marketing
+P03,weighted,5,0,0,0,0,0.0,0.0,0.0,0.0,Marketing
+P04,keyword,5,0,0,0,0,0.0,0.0,0.0,0.0,Quantitative
+P04,weighted,5,0,0,0,0,0.0,0.0,0.0,0.0,Quantitative
+P05,keyword,5,0,0,0,0,0.0,0.0,0.0,0.0,Data operations
+P05,weighted,5,0,0,0,0,0.0,0.0,0.0,0.0,Data operations

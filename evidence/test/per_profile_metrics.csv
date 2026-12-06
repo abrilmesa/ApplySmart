@@ -1,0 +1,41 @@
+resume_id,method,slots_filled,good_fits,fits_rater_a,fits_rater_b,either_rater_good_fits,precision_at_5,precision_rater_a,precision_rater_b,precision_either_rater,profile_type
+P06,keyword,5,0,1,0,1,0.0,0.2,0.0,0.2,Reporting
+P06,weighted,5,1,1,1,1,0.2,0.2,0.2,0.2,Reporting
+P07,keyword,5,0,1,0,1,0.0,0.2,0.0,0.2,Reporting
+P07,weighted,5,0,0,0,0,0.0,0.0,0.0,0.0,Reporting
+P08,keyword,5,0,0,0,0,0.0,0.0,0.0,0.0,Reporting
+P08,weighted,5,0,0,0,0,0.0,0.0,0.0,0.0,Reporting
+P09,keyword,5,0,0,0,0,0.0,0.0,0.0,0.0,Reporting
+P09,weighted,5,0,0,0,0,0.0,0.0,0.0,0.0,Reporting
+P10,keyword,5,1,1,1,1,0.2,0.2,0.2,0.2,Reporting
+P10,weighted,5,2,2,2,2,0.4,0.4,0.4,0.4,Reporting
+P11,keyword,5,0,1,0,1,0.0,0.2,0.0,0.2,BI
+P11,weighted,5,0,0,0,0,0.0,0.0,0.0,0.0,BI
+P12,keyword,5,1,1,1,1,0.2,0.2,0.2,0.2,BI
+P12,weighted,5,1,1,1,1,0.2,0.2,0.2,0.2,BI
+P13,keyword,5,0,0,0,0,0.0,0.0,0.0,0.0,BI
+P13,weighted,5,0,0,0,0,0.0,0.0,0.0,0.0,BI
+P14,keyword,5,0,0,0,0,0.0,0.0,0.0,0.0,BI
+P14,weighted,5,0,0,0,0,0.0,0.0,0.0,0.0,BI
+P15,keyword,5,0,0,0,0,0.0,0.0,0.0,0.0,BI
+P15,weighted,5,1,1,1,1,0.2,0.2,0.2,0.2,BI
+P16,keyword,5,2,2,3,3,0.4,0.4,0.6,0.6,Marketing
+P16,weighted,5,1,1,2,2,0.2,0.2,0.4,0.4,Marketing
+P17,keyword,5,0,0,0,0,0.0,0.0,0.0,0.0,Marketing
+P17,weighted,5,0,0,0,0,0.0,0.0,0.0,0.0,Marketing
+P18,keyword,5,0,0,0,0,0.0,0.0,0.0,0.0,Marketing
+P18,weighted,5,0,0,0,0,0.0,0.0,0.0,0.0,Marketing
+P19,keyword,5,0,0,0,0,0.0,0.0,0.0,0.0,Marketing
+P19,weighted,5,0,0,0,0,0.0,0.0,0.0,0.0,Marketing
+P20,keyword,5,0,0,1,1,0.0,0.0,0.2,0.2,Quantitative
+P20,weighted,5,0,0,1,1,0.0,0.0,0.2,0.2,Quantitative
+P21,keyword,5,0,0,0,0,0.0,0.0,0.0,0.0,Quantitative
+P21,weighted,5,1,1,1,1,0.2,0.2,0.2,0.2,Quantitative
+P22,keyword,5,0,0,0,0,0.0,0.0,0.0,0.0,Quantitative
+P22,weighted,5,0,0,0,0,0.0,0.0,0.0,0.0,Quantitative
+P23,keyword,5,0,0,0,0,0.0,0.0,0.0,0.0,Data operations
+P23,weighted,5,0,0,0,0,0.0,0.0,0.0,0.0,Data operations
+P24,keyword,5,0,0,0,0,0.0,0.0,0.0,0.0,Data operations
+P24,weighted,5,0,0,0,0,0.0,0.0,0.0,0.0,Data operations
+P25,keyword,5,0,0,0,0,0.0,0.0,0.0,0.0,Data operations
+P25,weighted,5,1,1,1,1,0.2,0.2,0.2,0.2,Data operations

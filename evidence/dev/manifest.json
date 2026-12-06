@@ -1,0 +1,15 @@
+{
+  "source_sha256": "de33f27c8d1b226014e0cede003404e9b0acb66db718671fda9b3e3538eca6ea",
+  "profiles_sha256": "675972627e4f08bc5f44cce986e9ae093c394fc93d5a5f3ac46d3e1168e3a4a6",
+  "scoring_sha256": "081e9ef43f134fc0405bd245670fd13e80536e5e6a2e42dc578724eec3906d64",
+  "workflow_sha256": "79fedbb104e5e176047d4b4a7063d4814be3a243a2ec225618e2ed20cd402763",
+  "eligibility_sha256": "295f6abe178df792841b0237512a80e42253399cf36c78b146ea018c6bdc190c",
+  "jobs_before_screen": 98,
+  "jobs_excluded_by_screen": 17,
+  "candidate_jobs": 81,
+  "jobs_with_detected_skills": 65,
+  "jobs_with_detected_required_skills": 27,
+  "resumes": 5,
+  "pairs_to_rate": 38,
+  "seed": 42
+}

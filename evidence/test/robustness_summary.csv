@@ -1,0 +1,7 @@
+method,condition,same_order,shortlist_overlap
+keyword,add_synthetic_contact,1.0,1.0
+keyword,drop_last_sentence,0.6,0.7490476190476191
+keyword,reorder_sentences,1.0,1.0
+weighted,add_synthetic_contact,1.0,1.0
+weighted,drop_last_sentence,0.6,0.7659523809523809
+weighted,reorder_sentences,1.0,1.0
