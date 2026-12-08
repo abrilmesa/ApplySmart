@@ -1,0 +1,54 @@
+{
+  "profiles": 20,
+  "weighted_better_tied_worse": [
+    5,
+    14,
+    1
+  ],
+  "sign_test_two_sided_p": 0.219,
+  "rater_table": {
+    "both_fit": 9,
+    "neither_fit": 133,
+    "rater_a_only": 3,
+    "rater_b_only": 2
+  },
+  "raw_agreement": 0.966,
+  "cohens_kappa": 0.76,
+  "pairs_either_called_fit": 14,
+  "agreed_fits_among_surfaced_pairs": 9,
+  "profiles_with_no_agreed_fit_surfaced": 13,
+  "best_possible_precision_at_5_on_surfaced_pairs": 0.09,
+  "weighted_rank1_agreed_fits": 0,
+  "keyword_rank1_agreed_fits": 1,
+  "weighted_agreed_fit_ranks": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+  ],
+  "weighted_top3_postings": {
+    "3906246968": {
+      "weighted_slots": 13,
+      "rank1_profiles": 5,
+      "agreed_fits": 0
+    },
+    "3884807500": {
+      "weighted_slots": 8,
+      "rank1_profiles": 2,
+      "agreed_fits": 0
+    },
+    "3889413788": {
+      "weighted_slots": 7,
+      "rank1_profiles": 5,
+      "agreed_fits": 0
+    }
+  },
+  "agreed_rejections": 133,
+  "rejections_citing_experience": 61,
+  "rejections_citing_3plus_years": 30,
+  "rejections_citing_under_3_years": 31
+}

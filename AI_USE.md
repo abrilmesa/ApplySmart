@@ -1,21 +1,49 @@
 # AI use record
 
-## December 5, 2026
+## Summary
 
-- **System** OpenAI Codex. Exact model version was unavailable in the chat.
+| | |
+| --- | --- |
+| **Tools** | OpenAI Codex (exact model version unavailable in the chat) for code, fictional profiles, demo postings, notebook, documentation, report drafts and rewording of some rating reasons. Claude (Anthropic, Opus 5.5) for a pre-submission review on December 6, 2026. |
+| **Not delegated** | Every 0/1 fit label was chosen by a human rater. No AI tool proposed, changed or filled a fit label. |
+| **AI and rating reasons** | Codex reworded some written reasons for clarity after the raters chose their labels. It did not change any 0/1 label. The reasons explain the labels; the metrics use only the labels. |
+| **Raters** | Valeria Davila was Rater A (`pilot_v1/ratings_1.csv`, `ratings/pilot_followup_1.csv`, `ratings/test_1.csv`). Abril Mesa Roca was Rater B (the matching `_2` files). Both rated every round independently from the shuffled blind packet. Neither saw methods, ranks, scores, `rankings_internal.csv` or `pairs_internal.csv` before rating. |
+
+## December 5, 2026: build and pilot
+
 - **Material prompts** The project conversation contains the original request to help complete a course-appropriate capstone that the student can defend, the Blackboard rules and submitted proposal, the request to focus on the December 10 submission and use the lecture slides and exercises as a scope guide, and the clarification “the proposal is all we have so far.”
-- **Output used** Codex proposed the dataset and synthetic-profile approach and drafted the scoring code, rating workflow, fictional profiles and demo postings, notebook, and documentation. No consequential human fit judgment was delegated to the assistant. The 2:1 weight and skill dictionary are explicit design choices to review before freezing the benchmark.
-- **Verification by Codex** Dataset version and listed license were checked against Kaggle's source metadata. Codex manually checked a practice item scoring 4 under keyword overlap and 6 under weighting, checked parsing and empty-input behavior, regenerated the real development packet byte-for-byte, and ran the development and test evaluation commands in a separate folder with mechanical dummy labels. Those labels and their scores were excluded from the deliverables. The team should independently verify the scoring on a hand-worked pair, check the filter and extraction on an actual posting, rerun the demo, and reproduce the metrics from the original independent rating files.
-- **Limitations and changes** The data plan uses fictional profiles in place of the proposed public résumé dataset. A source dataset with extracted skill lists alone did not preserve evidence about required skills, so the workflow uses job descriptions. An initial preparation run failed when the file fingerprint function received a string path. Codex corrected it, reproduced the packet, and verified the required/preferred section parser on heading examples drawn from the historical postings.
-- **Human decisions and checks to add** Record the team's review of the data change, final dictionary and weight choice, rating rule changes, source and code checks performed by each member, mistakes found or corrected, selection decision, and each person's contribution. Record any additional material prompts and outputs.
+- **Output used** Codex proposed the dataset and synthetic-profile approach and drafted the scoring code, rating workflow, fictional profiles and demo postings, notebook, and documentation.
+- **Verification by Codex** Dataset version and listed license were checked against Kaggle's source metadata. Codex manually checked a practice item scoring 4 under keyword overlap and 6 under weighting, checked parsing and empty-input behavior, regenerated the real development packet byte-for-byte, and ran the development and test evaluation commands in a separate folder with mechanical dummy labels. Those labels and their scores were excluded from the deliverables.
+- **Failures and corrections** The data plan uses fictional profiles in place of the proposed public résumé dataset. A source dataset with extracted skill lists alone did not preserve evidence about required skills, so the workflow uses job descriptions. An initial preparation run failed when the file fingerprint function received a string path. Codex corrected it, reproduced the packet, and verified the required/preferred section parser on heading examples drawn from the historical postings.
 
+### Initial pilot and follow-up
 
-## Initial pilot and follow-up
+Abril supplied both raters' completed blind pilot files. Codex verified the 39 pair IDs, checked that the displayed material matched the source packet, and used the submitted labels unchanged. Both raters raised experience and qualification conflicts in their written reasons. Codex used only development evidence to propose a shared eligibility filter, tested alternative text patterns against development examples, and prepared a seven-pair supplemental rating sheet. The raters knew these seven pairs were new after the screen but still saw no methods, ranks or scores. The held-out profiles remained unscored.
 
-Abril supplied two completed blind rating files. Codex verified the 39 pair IDs, checked that the displayed material matched the source packet, and used the submitted labels unchanged. Both raters raised experience and qualification conflicts in their written reasons. Codex used only development evidence to propose a shared eligibility filter, tested alternative text patterns against development examples, and prepared a seven-pair supplemental rating sheet. The team will independently rate the new pairs. The held-out profiles remain unscored.
+Codex verified both seven-pair follow-up sheets against the exported packet, preserved the submitted judgments, reproduced the pilot comparison, and checked that the held-out packet used the same frozen source, settings and code with a disjoint profile set. No held-out judgments were provided or generated by AI.
 
-Codex verified both seven-pair follow-up sheets against the exported packet, preserved the submitted judgments, reproduced the pilot comparison, and checked that the held-out packet used the same frozen source, settings and code with a disjoint profile set. No held-out judgments were provided or generated.
+## December 6, 2026: held-out evaluation
 
-## December 6, 2026
+Abril supplied both raters' completed held-out files. Codex checked all 147 IDs and compared each résumé, job title and posting description against the frozen packet after normalizing whitespace. Codex preserved the human judgments, executed the scoring workflow, cross-checked the summary against per-profile totals and the two-rater agreement table, and drafted the final PDF and reproducibility instructions.
 
-Abril supplied both completed held-out files. Codex checked all 147 IDs and compared each résumé, job title and posting description against the frozen packet after normalizing whitespace. Codex preserved the human judgments, executed the scoring workflow, cross-checked the summary against per-profile totals and the two-rater agreement table, and drafted the final PDF and reproducibility instructions. It preserved the selected rule and held-out data and used human fit judgments for all results. The team should add its own live verification, reproduction and contribution details before submission.
+## December 6, 2026: Claude review and resulting changes
+
+- **Prompt** The team asked Claude for a strict pre-submission review of the PDF and the `capstone-final` tag (`a025640`) against the course requirements and rubric, then asked it to make every change it recommended without going beyond that scope.
+- **What Claude verified** It cloned the tag, confirmed the commit, and ran `python run.py demo`, every notebook cell, and `python reproduce.py`; all archived outputs matched byte-for-byte under Python 3.14 and pandas 3.0.5. It recomputed 4 of 100 and 8 of 100 agreed fits directly from the rating files.
+- **What Claude found** The PDF overstated the comparison (5 profiles better, 1 worse, 14 tied; two-sided sign test p ≈ 0.22). The error analysis treated a repeated failure as a single case. Inter-rater agreement was reported only as raw agreement. This record and the contribution statement were incomplete, and the PDF attributed Codex's checks to the team.
+- **Changes made** Added `analysis/error_analysis.py`, which reads only archived files and reports the sign test, Cohen's kappa, the best possible Precision@5 on surfaced pairs, rank positions of agreed fits, the postings that fill the weighted lists, and experience requirements cited in agreed rejections. Revised the PDF wording, error analysis, limitations and contributions; completed this record; clarified `DATA.md`, `README.md` and the notebook's Colab setup. No scoring rule, screen, profile, catalog, rating or archived evidence file changed, so `reproduce.py` verifies the same results. The released tag `capstone-final` was left unchanged; the revised package is tagged `capstone-final-v2`.
+
+## Consequential human decisions
+
+Both members shared these decisions.
+
+- Replace the proposal's public résumé dataset with 25 fictional profiles to avoid exposing real résumé data, after reviewing the profiles.
+- Accept the skill dictionary and the 2:1 required-skill weight as the two rules to compare. Neither was tuned after the pilot: `applysmart.py` is identical in `pilot_v1/source/` and the final version.
+- Adopt the eligibility screen after both raters flagged experience conflicts in the pilot.
+- Keep the selection rule and the 60% target, which were already in the pilot code (`pilot_v1/source/run.py`), and select weighting for held-out confirmation because it led on development.
+- Keep ApplySmart out of student use after it missed the target, and leave the frozen held-out results unchanged.
+
+## Team verification
+
+- **Valeria Davila** ran `capstone-final` on her own Mac on December 6, 2026 with Python 3.14.6. The scoring code, data, ratings and evidence in that tag are identical to `capstone-final-v2`. The demo's first row (D01) scored keyword 4 and weighted 6, matching her hand calculation: four shared skills, plus one extra point each for Excel and SQL because the posting lists them as required. `reproduce.py` printed "Verified original pilot, screened pilot, and held-out results against the archived evidence."
+- **Abril Mesa Roca** ran `python3 run.py demo`, `python3 reproduce.py` and `python3 analysis/error_analysis.py` on December 7, 2026 with Python 3.14.6. The demo's first row scored keyword 4 and weighted 6; `reproduce.py` printed "Verified original pilot, screened pilot, and held-out results against the archived evidence"; the analysis counts matched the PDF.
